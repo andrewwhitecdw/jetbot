@@ -17,7 +17,7 @@ def platform_notebooks_dir():
 
 def platform_model_str():
     with open('/proc/device-tree/model', 'r') as f:
-        return str(f.read()[:-1])
+        return f.read()[:-1]
 
 
 def platform_is_nano():
