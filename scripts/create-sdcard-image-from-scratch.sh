@@ -88,7 +88,7 @@ python3 -c "from notebook.auth.security import set_password; set_password('$pass
 sudo chown -R jetbot:jetbot ~/.local/share/
 
 # Install jupyter_clickable_image_widget
-echo "\e[42m Install jupyter_clickable_image_widget \e[0m"
+echo -e "\e[42m Install jupyter_clickable_image_widget \e[0m"
 cd
 sudo apt-get install libssl1.0-dev
 git clone https://github.com/jaybdub/jupyter_clickable_image_widget
