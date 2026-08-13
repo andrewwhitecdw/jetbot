@@ -68,8 +68,6 @@ class GstCamera(object):
         caps = sample.get_caps()
         height = caps.get_structure(0).get_value('height')
         width = caps.get_structure(0).get_value('width')
-        (result, mapinfo) = buf.map(Gst.MapFlags.READ)
-
         image = np.ndarray(
             shape=(height, width, 3),
             buffer=buf.extract_dup(0, buf.get_size()),  # extract_dup to copy
@@ -79,8 +77,6 @@ class GstCamera(object):
         for cb in self._on_image_callbacks:
             cb(image)
             
-        buf.unmap(mapinfo)
-        
         return Gst.FlowReturn.OK
     
     def start(self):
