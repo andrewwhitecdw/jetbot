@@ -5,9 +5,7 @@ import time
 import numpy as np
 import gi
 gi.require_version('Gst', '1.0')
-import logging
 import atexit
-import numpy as np
 from gi.repository import GObject, Gst
 
 
