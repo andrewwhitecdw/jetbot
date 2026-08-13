@@ -23,7 +23,9 @@ JUPYTER_SERVICE_NAME = 'jetbot_jupyter'
 
 
 def get_jupyter_service(working_directory):
-    assert(os.path.isdir(working_directory))
+    if not os.path.isdir(working_directory):
+        raise NotADirectoryError(
+            "Working directory does not exist or is not a directory: %s" % working_directory)
     service_str = JUPYTER_SERVICE_TEMPLATE % (getpass.getuser(), working_directory)
     return service_str
 
