@@ -9,7 +9,6 @@ from ipywidgets.widgets.widget_controller import Axis, Button
 import traitlets
 import time
 import threading
-import time
 
 
 def _clamp(x):
