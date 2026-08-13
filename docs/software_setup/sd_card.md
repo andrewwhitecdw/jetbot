@@ -55,9 +55,9 @@ Download the pre-built JetBot SD card image from the table below.  Make sure to 
 
 1. Insert an SD card into your desktop machine
 
-3. Using [Etcher](https://www.balena.io/etcher/), select the image you downloaded above and flash it onto the SD card.
+2. Using [Etcher](https://www.balena.io/etcher/), select the image you downloaded above and flash it onto the SD card.
 
-4. Remove the SD card from your desktop machine
+3. Remove the SD card from your desktop machine
 
 ## Step 3 - Boot Jetson Nano
 
@@ -103,9 +103,9 @@ After your robot is connected to WiFi, you no longer need to have the robot conn
 
 3. Power the JetBot from the USB battery pack by plugging in the micro-USB cable
 4. Wait a bit for JetBot to boot
-2. Check the IP address of your robot on the *piOLED* display screen.  Enter this in place of ``<jetbot_ip_address>`` in the next command
-3. Navigate to ``http://<jetbot_ip_address>:8888`` from your desktop's web browser. You can do this from any machine on your local network.  
-4. Sign in using the password ``jetbot``.
+5. Check the IP address of your robot on the *piOLED* display screen.  Enter this in place of ``<jetbot_ip_address>`` in the next command
+6. Navigate to ``http://<jetbot_ip_address>:8888`` from your desktop's web browser. You can do this from any machine on your local network.  
+7. Sign in using the password ``jetbot``.
 
 That's it, you've now accessed JetBot's remote programming environment! 
 
