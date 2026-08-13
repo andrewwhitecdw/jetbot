@@ -114,10 +114,12 @@ sudo python3 setup.py install
 cd jetbot/utils
 python3 create_stats_service.py
 sudo mv jetbot_stats.service /etc/systemd/system/jetbot_stats.service
+sudo systemctl daemon-reload
 sudo systemctl enable jetbot_stats
 sudo systemctl start jetbot_stats
 python3 create_jupyter_service.py
 sudo mv jetbot_jupyter.service /etc/systemd/system/jetbot_jupyter.service
+sudo systemctl daemon-reload
 sudo systemctl enable jetbot_jupyter
 sudo systemctl start jetbot_jupyter
 
