@@ -19,7 +19,7 @@ class OpenCvGstCamera(CameraBase):
 
     def __init__(self, *args, **kwargs):
         self.value = np.empty((self.height, self.width, 3), dtype=np.uint8)
-        super().__init__(self, *args, **kwargs)
+        super().__init__(*args, **kwargs)
 
         try:
             self.cap = cv2.VideoCapture(self._gst_str(), cv2.CAP_GSTREAMER)
