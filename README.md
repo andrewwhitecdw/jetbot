@@ -4,7 +4,7 @@
 
 > Looking for a quick way to get started with JetBot?  Many third party kits are [now available](https://jetbot.org/master/third_party_kits.html)!
 
-<img src="../..//wiki/images/jetson-jetbot-illustration_1600x1260.png" height="256">
+<img src="https://raw.githubusercontent.com/wiki/NVIDIA-AI-IOT/jetbot/images/jetson-jetbot-illustration_1600x1260.png" height="256">
 
 JetBot is an open-source robot platform for AI learning and experimentation.
 The original NVIDIA JetBot reference design is an NVIDIA-designed open-source
