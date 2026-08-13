@@ -133,7 +133,7 @@ class TRTModel(object):
         return self.execute(*inputs)
 
     def destroy(self):
+        self.context.destroy()
+        self.engine.destroy()
         self.runtime.destroy()
         self.logger.destroy()
-        self.engine.destroy()
-        self.context.destroy()
