@@ -4,6 +4,10 @@ window.addEventListener("DOMContentLoaded", function() {
   var ex = new RegExp("/?css/version-select.css$");
   var sheet = document.querySelector('link[href$="version-select.css"]');
 
+  if (!sheet) {
+    return;
+  }
+
   var ABS_BASE_URL = sheet.href.replace(ex, "");
   var CURRENT_VERSION = ABS_BASE_URL.split("/").pop();
 
@@ -25,10 +29,14 @@ window.addEventListener("DOMContentLoaded", function() {
   xhr.onload = function() {
     var versions = JSON.parse(this.responseText);
 
-    var realVersion = versions.find(function(i) {
+    var match = versions.find(function(i) {
       return i.version === CURRENT_VERSION ||
              i.aliases.includes(CURRENT_VERSION);
-    }).version;
+    });
+    if (!match) {
+      return;
+    }
+    var realVersion = match.version;
 
     var select = makeSelect(versions.map(function(i) {
       return {text: i.title, value: i.version};
@@ -43,6 +51,9 @@ window.addEventListener("DOMContentLoaded", function() {
     container.appendChild(select);
 
     var sidebar = document.querySelector(".md-nav--primary > .md-nav__list");
+    if (!sidebar || !sidebar.parentNode) {
+      return;
+    }
     sidebar.parentNode.insertBefore(container, sidebar);
   };
   xhr.send();
