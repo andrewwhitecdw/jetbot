@@ -51,6 +51,9 @@
 
 - Initial release with JetPack 4.2 SD card image.  Found [here](https://drive.google.com/open?id=1RgQ99QOqhcNxivSNJpetXdoOCqUWAWH_)
 
-[Master]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.4.0...HEAD
+[Master]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.4.3...HEAD
+[0.4.3]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.4.2...v0.4.3
+[0.4.2]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.4.1...v0.4.2
+[0.4.1]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/NVIDIA-AI-IOT/jetbot/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/NVIDIA-AI-IOT/jetbot/releases/tag/v0.3.0
