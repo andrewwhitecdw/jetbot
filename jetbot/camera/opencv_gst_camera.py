@@ -53,7 +53,7 @@ class OpenCvGstCamera(CameraBase):
     def start(self):
         if not self.cap.isOpened():
             self.cap.open(self._gst_str(), cv2.CAP_GSTREAMER)
-        if not hasattr(self, 'thread') or not self.thread.isAlive():
+        if not hasattr(self, 'thread') or not self.thread.is_alive():
             self.thread = threading.Thread(target=self._capture_frames)
             self.thread.start()
 
