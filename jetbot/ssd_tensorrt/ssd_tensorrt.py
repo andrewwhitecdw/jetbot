@@ -55,6 +55,13 @@ def load_plugins():
     ctypes.CDLL(library_path)
 
 
+def _remove_nms_inputs(dynamic_graph):
+    nms_node = dynamic_graph.find_nodes_by_op('NMS_TRT')[0]
+    nms_node.input[:] = [
+        name for name in nms_node.input if TRT_INPUT_NAME not in name
+    ]
+
+
 def _get_feature_map_shape(config):
     width = config.model.ssd.image_resizer.fixed_shape_resizer.width
     fms = []
@@ -200,10 +207,7 @@ def ssd_pipeline_to_uff(checkpoint_path, config_path,
     dynamic_graph.collapse_namespaces(namespace_plugin_map)
 
     # fix name
-    for i, name in enumerate(
-            dynamic_graph.find_nodes_by_op('NMS_TRT')[0].input):
-        if TRT_INPUT_NAME in name:
-            dynamic_graph.find_nodes_by_op('NMS_TRT')[0].input.pop(i)
+    _remove_nms_inputs(dynamic_graph)
 
     dynamic_graph.remove(
         dynamic_graph.graph_outputs, remove_exclusive_dependencies=False)
