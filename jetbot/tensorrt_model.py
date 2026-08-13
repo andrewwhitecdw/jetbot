@@ -35,7 +35,7 @@ def torch_device_to_trt(device):
     elif device.type == torch.device('cpu').type:
         return trt.TensorLocation.HOST
     else:
-        return TypeError('%s is not supported by tensorrt' % device)
+        raise TypeError('%s is not supported by tensorrt' % device)
 
 
 def torch_device_from_trt(device):
@@ -44,7 +44,7 @@ def torch_device_from_trt(device):
     elif device == trt.TensorLocation.HOST:
         return torch.device('cpu')
     else:
-        return TypeError('%s is not supported by torch' % device)
+        raise TypeError('%s is not supported by torch' % device)
 
     
 class TRTModel(object):
