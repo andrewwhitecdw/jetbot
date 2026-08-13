@@ -20,7 +20,7 @@ class ZmqCamera(CameraBase):
     
     def __init__(self, *args, **kwargs):
         self.value = np.zeros((224, 224, 3), dtype=np.uint8)  # set default image
-        super().__init__(self, *args, **kwargs)
+        super().__init__(*args, **kwargs)
         
         self._running = False
         self._port = 1807
