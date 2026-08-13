@@ -39,7 +39,7 @@ This page details how you can configure your Jetson system to use JetBot without
 6. Install other miscellaneous dependencies
 
     ```bash
-    sudo apt-get update && apt-get install -y supervisor unzip
+    sudo apt-get update && sudo apt-get install -y supervisor unzip
     sudo apt install -y python3-smbus && pip3 install pyzmq
     ```
 
