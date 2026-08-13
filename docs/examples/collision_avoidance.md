@@ -26,7 +26,7 @@ JetBot safe!  We'll teach JetBot to detect two scenarios ``free`` and ``blocked`
 1. Connect to your robot by navigating to ``http://<jetbot_ip_address>:8888``
 2. Sign in with the default password ``jetbot``
 3. In the Jupyter Lab tab, navigate to ``~/collision_avoidance``
-5. Open and follow the [``train_model_resnet18.ipynb``](https://github.com/NVIDIA-AI-IOT/jetbot/blob/master/notebooks/collision_avoidance/data_collection.ipynb) notebook
+5. Open and follow the [``train_model_resnet18.ipynb``](https://github.com/NVIDIA-AI-IOT/jetbot/blob/master/notebooks/collision_avoidance/train_model_resnet18.ipynb) notebook
 
 ##### Option 2 - Train on other GPU machine
 1. Connect to a GPU machine with PyTorch installed and a Jupyter Lab server running
