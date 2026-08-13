@@ -31,7 +31,7 @@ class OpenCvGstCamera(CameraBase):
 
             self.value = image
             self.start()
-        except:
+        except Exception:
             self.stop()
             raise RuntimeError(
                 'Could not initialize camera.  Please see error trace.')
