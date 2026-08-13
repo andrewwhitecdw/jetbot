@@ -4,8 +4,8 @@ from setuptools import setup, find_packages, Extension
 
 
 def build_libs():
-    subprocess.call(['cmake', '.'])
-    subprocess.call(['make'])
+    subprocess.check_call(['cmake', '.'])
+    subprocess.check_call(['make'])
     
 
 build_libs()
