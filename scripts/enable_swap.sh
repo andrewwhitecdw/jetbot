@@ -14,7 +14,9 @@ make_swap(){
 	sudo chmod 600 ${SWAPLOCATION}
 	sudo mkswap ${SWAPLOCATION}
 	sudo swapon ${SWAPLOCATION}
-	sudo bash -c 'echo "/swfile none swap sw 0 0" >> /etc/fstab'
+	if ! sudo grep -q "^${SWAPLOCATION} " /etc/fstab; then
+		echo "${SWAPLOCATION} none swap sw 0 0" | sudo tee -a /etc/fstab > /dev/null
+	fi
 }
 
 remove_swap(){
